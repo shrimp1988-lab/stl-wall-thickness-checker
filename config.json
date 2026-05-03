@@ -1,0 +1,9 @@
+{
+  "min_wall_thickness": 0.6,
+  "max_search_dist": 10.0,
+  "min_valid_dist": 0.05,
+  "min_region_area": 1.0,
+  "cross_leak_threshold": 0.8,
+  "analysis_mode": "auto",
+  "ray_chunk_size": 200000
+}
